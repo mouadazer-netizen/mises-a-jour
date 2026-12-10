@@ -1,8 +1,8 @@
 {
-  "version": "0.3.142",
-  "fichier": "Para-Booking-0.3.142.paquet",
-  "sha256": "c3a27d72f2e99a0ef75aeef16f2cc6600b9f17b75b0674f3f023397c65af9ec5",
-  "taille": 3180711,
-  "publie": "2026-12-09T23:01:17Z",
-  "commit": "5f7e7301e19cf7b0684e16a6bdb70e685ac6378e"
+  "version": "0.3.143",
+  "fichier": "Para-Booking-0.3.143.paquet",
+  "sha256": "7f5d38e98cd400e920c286278965257fa81b4b9a24c46bc296d184b97d47fb63",
+  "taille": 3182472,
+  "publie": "2026-12-10T00:49:00Z",
+  "commit": "4cda021fb9f2236fa5966706e20974d345e01828"
 }
